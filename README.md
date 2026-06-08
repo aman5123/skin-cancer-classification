@@ -8,7 +8,8 @@
 
 A state-of-the-art Deep Learning pipeline for classifying skin lesions into 7 diagnostic categories using the **HAM10000 dataset** ("Human Against Machine with 10000 training images"). 
 
-This project uses a pretrained **EfficientNet-BThis repository contains a complete MEAN stack symptom checker application.
+This project uses a pretrained **EfficientNet-B3** 
+This repository contains a complete MEAN stack symptom checker application.
 
 MongoDB: stores symptom submissions and history.
 Express: REST API backend.
