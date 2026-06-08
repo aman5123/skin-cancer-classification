@@ -1,0 +1,73 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyTorch checkpoints and models
+*.pth
+*.pt
+best_fold*.pth
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Optuna databases
+*.db
+
+# Outputs / plots generated during run
+curve_fold*.png
+cm_fold*.png
+class_dist.png
+optuna_plots.png
+test_confusion_matrix.png
+test_per_class_acc.png
+test_roc_curves.png
+test_confidence.png
+fold_accs.png
+
+# Local dataset directory (user specific)
+data/
+datasets/
+processed_skin/
+*ham10000*data*
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
